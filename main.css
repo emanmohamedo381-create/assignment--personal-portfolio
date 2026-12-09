@@ -1,0 +1,41 @@
+
+.heading {
+background: rebeccapurple;
+color: tan;
+padding-bottom:30px;
+padding-top: 30px;
+text-align: center;
+}
+.heading a{
+padding-inline-start: 20px;
+color: black;
+text-align: center;
+}
+h2{
+    text-align: center;
+    color: brown;
+}
+#ABOUTME{ 
+    border: 10px brown solid;
+    padding: 20px;
+    background: beige;
+}
+img{
+    border-radius: 50%;
+    width: 200px;
+    
+}
+.MYSKILLS{
+border: 10px brown solid;
+padding: 20px;
+background-color: beige;
+}
+#CONTACTME {
+border: 10px brown solid;
+padding: 20px;
+background: beige;
+}
+h3{ 
+color:red;
+
+}
